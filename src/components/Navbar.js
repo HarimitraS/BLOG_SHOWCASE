@@ -19,13 +19,13 @@ const Navbar = () => {
               Home
             </Link>
             <Link
-              to="/"
+              to="/about"
               className="text-gray-600 hover:text-gray-800 px-3 py-2 rounded-md text-sm font-medium"
             >
               About
             </Link>
             <Link
-              to="/"
+              to="/contact"
               className="text-gray-600 hover:text-gray-800 px-3 py-2 rounded-md text-sm font-medium"
             >
               Contact
